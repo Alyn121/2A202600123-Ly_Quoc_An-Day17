@@ -1,0 +1,52 @@
+[
+  {
+    "content": "Python là ngôn ngữ lập trình bậc cao, dễ đọc, được sử dụng rộng rãi trong AI, web development, data science. Python hỗ trợ nhiều paradigm: OOP, functional, procedural.",
+    "category": "programming",
+    "topic": "python"
+  },
+  {
+    "content": "Docker là nền tảng container hóa, cho phép đóng gói ứng dụng và dependencies vào container. Khi kết nối giữa các container trong cùng network, dùng service name thay vì localhost.",
+    "category": "devops",
+    "topic": "docker"
+  },
+  {
+    "content": "Machine Learning là nhánh của AI, cho phép máy tính học từ dữ liệu. Các bước cơ bản: thu thập data, tiền xử lý, huấn luyện model, đánh giá, và triển khai.",
+    "category": "ai",
+    "topic": "machine-learning"
+  },
+  {
+    "content": "Git là hệ thống quản lý phiên bản phân tán. Các lệnh cơ bản: git add, git commit, git push, git pull, git branch, git merge. Nên commit thường xuyên với message rõ ràng.",
+    "category": "devops",
+    "topic": "git"
+  },
+  {
+    "content": "REST API là kiến trúc phổ biến cho web service. Các method chính: GET (đọc), POST (tạo), PUT (cập nhật), DELETE (xóa). Nên dùng status code phù hợp: 200, 201, 404, 500.",
+    "category": "web",
+    "topic": "rest-api"
+  },
+  {
+    "content": "LangChain và LangGraph là framework phổ biến để xây dựng ứng dụng AI với LLM. LangGraph cho phép tạo agent workflows dạng graph với state management.",
+    "category": "ai",
+    "topic": "langchain"
+  },
+  {
+    "content": "Dị ứng thực phẩm phổ biến bao gồm: sữa bò, đậu nành, đậu phộng, hải sản, trứng, lúa mì. Người bị dị ứng cần đọc kỹ nhãn thực phẩm và thông báo cho nhà hàng.",
+    "category": "health",
+    "topic": "allergy"
+  },
+  {
+    "content": "Để debug hiệu quả trong Python, có thể dùng: print(), logging module, pdb debugger, hoặc IDE debugger. Logging tốt hơn print vì có level (DEBUG, INFO, WARNING, ERROR).",
+    "category": "programming",
+    "topic": "debugging"
+  },
+  {
+    "content": "Vector database (Chroma, FAISS, Pinecone) lưu trữ embeddings và hỗ trợ semantic search. Thích hợp cho RAG (Retrieval-Augmented Generation) applications.",
+    "category": "ai",
+    "topic": "vector-db"
+  },
+  {
+    "content": "Bảo mật dữ liệu cá nhân (PII) rất quan trọng. Cần mã hóa data at rest và in transit, áp dụng RBAC, có chính sách retention/deletion, và tuân thủ GDPR/PDPA.",
+    "category": "security",
+    "topic": "privacy"
+  }
+]

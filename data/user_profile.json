@@ -1,0 +1,116 @@
+{
+  "profile": {
+    "tên": "Bạn",
+    "tuổi": "22",
+    "ngành_học": "CNTT",
+    "học": "Python",
+    "dị_ứng": "",
+    "thích_ăn": "phở bò",
+    "machine_learning": true,
+    "sở_thích": "học tập",
+    "dịch_vụ": "service name",
+    "vấn đề": "Docker",
+    "HTTP_method": "GET, POST, PUT, DELETE, PATCH",
+    "nơi_làm": "Sài Gòn",
+    "nghề_nghiệp": "data scientist",
+    "thích": "cà phê sữa đá",
+    "thói_quen": "mỗi sáng",
+    "ngôn_ngữ_lập_trình": "Python",
+    "rate_limiting": false,
+    "lớp": "3",
+    "quê": "Huế"
+  },
+  "conflict_log": [
+    {
+      "timestamp": "2026-04-24T12:48:15.526718",
+      "key": "dị_ứng",
+      "old_value": "sữa bò",
+      "new_value": "đậu nành",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:49:46.782353",
+      "key": "sở_thích",
+      "old_value": "web development",
+      "new_value": "học tập",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:50:03.762724",
+      "key": "tên",
+      "old_value": "Linh",
+      "new_value": "An",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:50:03.763733",
+      "key": "tuổi",
+      "old_value": "25",
+      "new_value": "22",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:50:16.198313",
+      "key": "tên",
+      "old_value": "An",
+      "new_value": "Minh",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:51:44.003249",
+      "key": "tên",
+      "old_value": "Minh",
+      "new_value": "Bạn",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:51:48.344985",
+      "key": "tên",
+      "old_value": "Bạn",
+      "new_value": "Hùng",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:51:48.344985",
+      "key": "nghề_nghiệp",
+      "old_value": "developer",
+      "new_value": "data scientist",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:51:55.322945",
+      "key": "tên",
+      "old_value": "Hùng",
+      "new_value": "Thảo",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:52:02.799677",
+      "key": "tên",
+      "old_value": "Thảo",
+      "new_value": "Bạn",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:52:02.801160",
+      "key": "dị_ứng",
+      "old_value": "đậu nành",
+      "new_value": "",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:52:09.773576",
+      "key": "quê",
+      "old_value": "Hà Nội",
+      "new_value": "Đà Nẵng",
+      "action": "overwrite_with_new"
+    },
+    {
+      "timestamp": "2026-04-24T12:52:12.156401",
+      "key": "quê",
+      "old_value": "Đà Nẵng",
+      "new_value": "Huế",
+      "action": "overwrite_with_new"
+    }
+  ]
+}
